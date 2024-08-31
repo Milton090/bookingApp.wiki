@@ -1,4 +1,0 @@
-### Docker
-```
-docker compose up
-```
